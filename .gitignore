@@ -1,0 +1,8 @@
+﻿.idea/
+desktop.ini
+.~lock*
+~$*.xlsx
+~$*.xls
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
